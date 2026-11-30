@@ -11,6 +11,14 @@ Je transforme des données financières en outils de décision : tableaux de bor
 
 ## 📌 Projets
 
+### [Serenity & Velocity : analyse de risque et optimisation de portefeuilles](https://github.com/BantSERVER/portfolio-risk-analytics)
+Deux portefeuilles (prudent et dynamique) construits sur 15 actifs pour 2 Md$, mesurés puis optimisés. Projet MBA en équipe de 4.
+- VaR 10 jours à 99 %, max drawdown, bêta et alpha CAPM
+- Frontière efficiente de Markowitz optimisée avec scipy : **Sharpe du portefeuille prudent porté de 0,09 à 0,71** à volatilité quasi constante
+- Tableau de bord web des résultats
+
+`Python` `pandas` `SciPy` `Markowitz` `VaR` `CAPM`
+
 ### [Pilotage d'un portefeuille CEE : fiabilisation des données et décisionnel](https://github.com/BantSERVER/portfolio-cee)
 Un indicateur clé surestimé, une enquête jusqu'à la cause racine, puis la reconstruction du décisionnel.
 - Audit automatisé de formules Excel et de macros VBA (7 familles d'anomalies)
