@@ -19,6 +19,14 @@ Deux portefeuilles (prudent et dynamique) construits sur 15 actifs pour 2 Md$, m
 
 `Python` `pandas` `SciPy` `Markowitz` `VaR` `CAPM`
 
+### [Que vaut NVIDIA ? DCF, comparables et LBO](https://github.com/BantSERVER/nvidia-valuation)
+Valorisation au 31/10/2025 par les trois méthodes de la finance d'entreprise, puis confrontation aux résultats réels.
+- **DCF inversé** : le cours supposait 64 % de croissance annuelle pendant 5 ans, et la première année a donné +65 %
+- LBO démontré infaisable : la dette ne couvrirait que 12 % du prix
+- Synthèse en football field et classeur Excel de synthèse
+
+`Python` `DCF` `WACC` `Comparables` `LBO` `Excel`
+
 ### [Peut-on prévoir un cours de bourse à 30 jours ? Monte Carlo et backtest sur 6 actifs](https://github.com/BantSERVER/nvidia-price-forecasting-backtest)
 Plutôt que d'afficher une prévision, je la teste : près de 1 200 prévisions confrontées au prix réel (NVIDIA, Apple, S&P 500, or, EUR/USD, TotalEnergies).
 - **La prévision naïve gagne sur 4 actifs sur 6**, et prolonger la tendance récente est toujours la pire méthode
@@ -53,7 +61,7 @@ Application web qui lit des documents techniques de plus de 100 pages et détect
 | Données & code | Python (pandas, matplotlib, openpyxl), SQL |
 | Automatisation | Excel avancé, VBA, Power Automate |
 | IA appliquée | API Mistral AI, extraction de documents |
-| Finance | Comptabilité, contrôle budgétaire, analyse financière (CEGID, SAGE) |
+| Finance | Valorisation (DCF, comparables, LBO), comptabilité, contrôle budgétaire (CEGID, SAGE) |
 
 ---
 
