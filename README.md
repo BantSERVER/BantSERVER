@@ -19,6 +19,14 @@ Deux portefeuilles (prudent et dynamique) construits sur 15 actifs pour 2 Md$, m
 
 `Python` `pandas` `SciPy` `Markowitz` `VaR` `CAPM`
 
+### [Prévoir le cours de NVIDIA ? Monte Carlo et backtest](https://github.com/BantSERVER/nvidia-price-forecasting-backtest)
+Plutôt que d'afficher une prévision, je la teste : 195 prévisions à 30 jours confrontées au prix réellement observé.
+- **Aucune méthode ne bat la prévision naïve** (14,3 % d'erreur, contre 18,6 % pour la régression)
+- **L'intervalle de risque Monte Carlo est fiable** : 89 % de couverture pour un intervalle à 90 %
+- Correction d'une erreur d'unités qui sous-estimait l'incertitude d'un facteur 16
+
+`Python` `Monte Carlo` `Backtest` `Séries temporelles`
+
 ### [Pilotage d'un portefeuille CEE : fiabilisation des données et décisionnel](https://github.com/BantSERVER/portfolio-cee)
 Un indicateur clé surestimé, une enquête jusqu'à la cause racine, puis la reconstruction du décisionnel.
 - Audit automatisé de formules Excel et de macros VBA (7 familles d'anomalies)
