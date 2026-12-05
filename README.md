@@ -35,6 +35,14 @@ Plutôt que d'afficher une prévision, je la teste : près de 1 200 prévisions 
 
 `Python` `Monte Carlo` `Backtest` `Séries temporelles`
 
+### [Bank Marketing : quand un AUC de 0,92 cache un modèle inutilisable](https://github.com/BantSERVER/bank-marketing-leakage)
+Audit critique d'un modèle de ciblage bancaire que j'avais d'abord construit sous Dataiku.
+- **Fuite de données démontrée** : la durée de l'appel n'est connue qu'après l'appel ; sans elle, l'AUC passe de 0,93 à 0,79
+- Comparaison à la référence « appeler tout le monde » et seuil choisi à partir des coûts, pas par défaut
+- **À la proportion réelle de souscripteurs, appeler tout le monde perd 13 500 €, le modèle honnête en gagne 10 000 €**
+
+`Python` `scikit-learn` `Classification` `Fuite de données` `Dataiku`
+
 ### [Pilotage d'un portefeuille CEE : fiabilisation des données et décisionnel](https://github.com/BantSERVER/portfolio-cee)
 Un indicateur clé surestimé, une enquête jusqu'à la cause racine, puis la reconstruction du décisionnel.
 - Audit automatisé de formules Excel et de macros VBA (7 familles d'anomalies)
@@ -58,7 +66,7 @@ Application web qui lit des documents techniques de plus de 100 pages et détect
 | Domaine | Outils |
 |---|---|
 | BI & visualisation | Power BI, DAX, Power Query (M) |
-| Données & code | Python (pandas, matplotlib, openpyxl), SQL |
+| Données & code | Python (pandas, scikit-learn, matplotlib, openpyxl), SQL, Dataiku |
 | Automatisation | Excel avancé, VBA, Power Automate |
 | IA appliquée | API Mistral AI, extraction de documents |
 | Finance | Valorisation (DCF, comparables, LBO), comptabilité, contrôle budgétaire (CEGID, SAGE) |
